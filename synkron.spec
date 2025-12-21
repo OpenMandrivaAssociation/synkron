@@ -11,6 +11,7 @@ License:	GPLv2
 URL:		https://sourceforge.net/projects/synkron/
 Source0:	http://downloads.sourceforge.net/project/%name/%name/%version/%srcname-%{version}-src.tar.gz
 Source1:	Synkron.desktop
+BuildRequires:	make
 BuildRequires:	qt4-devel >= 4:4.3 desktop-file-utils
 Requires:	qt4-common >= 4:4.3
 
