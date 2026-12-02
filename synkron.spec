@@ -5,7 +5,7 @@
 Summary:	A synchronization tool with QT4 GUI
 Name:		synkron
 Version:	1.6.2
-Release:	2
+Release:	3
 Group:		File tools
 License:	GPLv2
 URL:		https://sourceforge.net/projects/synkron/
